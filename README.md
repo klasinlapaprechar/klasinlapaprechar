@@ -1,20 +1,7 @@
 ## Hi there 👋
 
-I’m interested in computer vision, convolutional neural networks (CNNs), and large language models (LLMs), particularly in the context of multimodal learning and medical imaging applications.
+I'm interested in world models and embodied robotics: how robots can learn an internal model of the physical world and use it to plan, act, and improve through reinforcement learning.
 
-My work focuses on building and experimenting with deep learning systems that combine vision encoders with transformer-based architectures, enabling structured representation learning from high-dimensional data such as medical images (e.g., MRI volumes) and associated unstructured clinical metadata.
+My background is in computer vision and RL. I've trained and benchmarked CNN/ViT architectures for medical imaging, and I'm now focused on the problems that come up when learning meets physics: simulation, control, and policies that generalize to the real world.
 
-I am particularly interested in representation learning, self-supervised pretraining, and the fusion of vision-language embeddings for downstream classification and reasoning tasks.
-
----
-
-## Currently Working On
-I am currently working on a medical imaging pipeline that integrates CNN-based segmentation models (e.g., nnU-Net / TotalSegmentator-style architectures) with transformer-based LLMs for structured clinical metadata parsing and multimodal feature fusion.
-
-The goal of this work is to:
-- Improve anatomical segmentation fidelity from volumetric MRI data
-- Learn robust latent embeddings from segmented regions of interest
-- Align imaging features with structured clinical language representations
-- Train downstream classification models for diagnostic prediction tasks
-
-This involves combining convolutional feature extractors, transformer encoders, and embedding-based fusion strategies to improve performance on complex medical imaging datasets.
+I'm particularly interested in model-based RL, learned world models (e.g., JEPA, Dreamer, Cosmos), vision-language-action models, and RL post-training for robot policies.
